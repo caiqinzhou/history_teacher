@@ -1,6 +1,6 @@
 # 设计规范（DESIGN.md）
 
-面向中小学生的历史学习网站。主力设备是**手机和 iPad**，其次是电脑和教室投影。任何 UI 改动前先读这份文档，改完按文末清单自查。
+面向中小学生的学习网站（历史 `history/`、道德与法治 `daofa/` 共用这份规范）。主力设备是**手机和 iPad**，其次是电脑和教室投影。任何 UI 改动前先读这份文档，改完按文末清单自查。
 
 ## 1. 设计原则
 
@@ -34,7 +34,8 @@
 
 ## 4. 视觉
 
-- **颜色 token**（`style.css :root`）：`--cn` 中国红 `#e0393e`，`--w` 世界蓝 `#2b7fd8`，`--gold` 强调金，`--ok` 正确绿，`--bad` 错误红，`--purple` 人物紫。中国 / 世界的配色在所有页面保持一致。
+- **道法**：主色绿 `#16a34a` + 蓝 `#2b7fd8`；四个单元各有主色（`units[].c`）；知识点类型色固定：是什么蓝、为什么橙、怎么做绿（`.t-is .t-why .t-how`）。
+- **颜色 token**（`style.css :root`，历史）：`--cn` 中国红 `#e0393e`，`--w` 世界蓝 `#2b7fd8`，`--gold` 强调金，`--ok` 正确绿，`--bad` 错误红，`--purple` 人物紫。中国 / 世界的配色在所有页面保持一致。
 - **类别色**（`CAT` in app.js）：政治、经济、文化、科技、军事、思想、社会各有一个颜色，用于 chips、卡片顶边和标签。
 - **时代色**（`PER` in app.js）：每个时代有主色和背景色；滚动时间轴时 `body` 背景平滑过渡到当前时代色。
 - **字体**：标题用 `ZCOOL KuaiLe`（Google Fonts，活泼），正文用系统中文字体；正文 ≥ 16px，详情正文 17px、行高 1.8。
@@ -65,6 +66,7 @@
 
 ```js
 // 在控制台运行：列出超出屏幕的元素和横向滚动容器
+// 注意：header 不能用 backdrop-filter / transform / filter，否则里面 position:fixed 的底部导航会被“关”在顶栏里
 const W = document.documentElement.clientWidth;
 [...document.querySelectorAll('#view *')].filter(e => { const b = e.getBoundingClientRect(); return b.width && (b.right > W + 1 || b.left < -1) && !e.closest('#graphBox, .reveal:not(.in)') });
 [...document.querySelectorAll('*')].filter(e => e.scrollWidth > e.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(e).overflowX));
