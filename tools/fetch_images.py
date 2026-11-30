@@ -23,13 +23,18 @@ def main():
     src = open(os.path.join(ROOT, "data.js"), encoding="utf-8").read()
     data = json.loads(src[src.index("{"):src.rindex("}") + 1])
     os.makedirs(OUT, exist_ok=True)
-    existing = {f.rsplit(".", 1)[0]: f for f in os.listdir(OUT) if f != "index.js"}
+    # <id>.jpg = from Wikipedia, <id>-ai.jpg = AI-generated illustration (preferred if both exist)
+    existing = {}
+    for f in sorted(os.listdir(OUT)):
+        if f != "index.js":
+            existing[f.rsplit(".", 1)[0].removesuffix("-ai")] = f
     manifest = {}
     for item in data["events"] + data["people"]:
         i, title = item["id"], item.get("w")
         page = "https://zh.wikipedia.org/wiki/" + urllib.parse.quote(title or "")
         if i in existing:
-            manifest[i] = {"src": "images/" + existing[i], "page": page}
+            f = existing[i]
+            manifest[i] = {"src": "images/" + f, "ai": True} if "-ai." in f else {"src": "images/" + f, "page": page}
             continue
         if not title:
             continue

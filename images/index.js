@@ -49,7 +49,7 @@ window.IMG = {
 },
 "athens": {
 "src": "images/athens.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%85%B8%E5%BC%8F%E6%B0%91%E4%B8%BB"
+"page": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%85%B8%E6%B0%91%E4%B8%BB"
 },
 "marathon": {
 "src": "images/marathon.jpg",
@@ -58,6 +58,10 @@ window.IMG = {
 "socrates": {
 "src": "images/socrates.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%A0%BC%E6%8B%89%E5%BA%95"
+},
+"shangyang": {
+"src": "images/shangyang-ai.jpg",
+"ai": true
 },
 "alexander": {
 "src": "images/alexander.jpg",
@@ -74,6 +78,10 @@ window.IMG = {
 "wall": {
 "src": "images/wall.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%9F%8E"
+},
+"chensheng": {
+"src": "images/chensheng-ai.jpg",
+"ai": true
 },
 "han": {
 "src": "images/han.jpg",
@@ -111,9 +119,17 @@ window.IMG = {
 "src": "images/mogao.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
 },
+"feishui": {
+"src": "images/feishui-ai.jpg",
+"ai": true
+},
 "westrome": {
 "src": "images/westrome.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+"page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
+},
+"xiaowen": {
+"src": "images/xiaowen-ai.jpg",
+"ai": true
 },
 "canal": {
 "src": "images/canal.jpg",
@@ -137,15 +153,19 @@ window.IMG = {
 },
 "jianzhen": {
 "src": "images/jianzhen.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E9%91%91%E7%9C%9F"
+"page": "https://zh.wikipedia.org/wiki/%E9%89%B4%E7%9C%9F"
 },
 "anshi": {
 "src": "images/anshi.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%8F%B2%E4%B9%8B%E4%BA%82"
+"page": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%8F%B2%E4%B9%8B%E4%B9%B1"
 },
 "charlemagne": {
 "src": "images/charlemagne.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E6%9B%BC"
+},
+"diamond": {
+"src": "images/diamond-ai.jpg",
+"ai": true
 },
 "song": {
 "src": "images/song.jpg",
@@ -155,13 +175,21 @@ window.IMG = {
 "src": "images/printing.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%AF%95%E6%98%87"
 },
+"wanganshi": {
+"src": "images/wanganshi-ai.jpg",
+"ai": true
+},
 "mengxi": {
 "src": "images/mengxi.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%A2%A6%E6%BA%AA%E7%AC%94%E8%B0%88"
 },
 "crusade": {
 "src": "images/crusade.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E5%8D%81%E5%AD%97%E8%BB%8D%E6%9D%B1%E5%BE%81"
+"page": "https://zh.wikipedia.org/wiki/%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81"
+},
+"jingkang": {
+"src": "images/jingkang-ai.jpg",
+"ai": true
 },
 "yuefei": {
 "src": "images/yuefei.jpg",
@@ -215,6 +243,10 @@ window.IMG = {
 "src": "images/reformation.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9"
 },
+"magellan": {
+"src": "images/magellan-ai.jpg",
+"ai": true
+},
 "copernicus": {
 "src": "images/copernicus.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%BF%83%E8%AF%B4"
@@ -233,7 +265,7 @@ window.IMG = {
 },
 "england": {
 "src": "images/england.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0"
+"page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%86%85%E6%88%98"
 },
 "qing": {
 "src": "images/qing.jpg",
@@ -279,9 +311,13 @@ window.IMG = {
 "src": "images/darwin.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%A7%8D%E8%B5%B7%E6%BA%90"
 },
+"yangwu": {
+"src": "images/yangwu-ai.jpg",
+"ai": true
+},
 "civilwar": {
 "src": "images/civilwar.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8C%97%E6%88%98%E4%BA%89"
+"page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%8D%97%E5%8C%97%E6%88%98%E4%BA%89"
 },
 "meiji": {
 "src": "images/meiji.jpg",
@@ -294,6 +330,10 @@ window.IMG = {
 "jiawu": {
 "src": "images/jiawu.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89"
+},
+"wuxu": {
+"src": "images/wuxu-ai.jpg",
+"ai": true
 },
 "wright": {
 "src": "images/wright.jpg",
@@ -365,7 +405,7 @@ window.IMG = {
 },
 "berlin": {
 "src": "images/berlin.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86"
+"page": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%A2%99"
 },
 "web": {
 "src": "images/web.jpg",
@@ -377,7 +417,7 @@ window.IMG = {
 },
 "hongkong": {
 "src": "images/hongkong.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%9E%E6%AD%B8"
+"page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%9E%E5%BD%92"
 },
 "shenzhou": {
 "src": "images/shenzhou.jpg",
@@ -389,7 +429,7 @@ window.IMG = {
 },
 "yu": {
 "src": "images/yu.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E7%A6%B9"
+"page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%A6%B9"
 },
 "confucius": {
 "src": "images/confucius.jpg",
@@ -509,7 +549,7 @@ window.IMG = {
 },
 "luther": {
 "src": "images/luther.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7"
+"page": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7"
 },
 "copernicus_p": {
 "src": "images/copernicus_p.jpg",

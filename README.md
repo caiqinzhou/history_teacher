@@ -31,4 +31,4 @@ python3 -m http.server 8765
 python3 tools/fetch_images.py
 ```
 按 `w` 字段从中文维基百科下载配图到 `images/`，并生成 `images/index.js`。已有的图会跳过。
-想换成自己的图（例如用 ChatGPT 生成的插画），把文件命名为 `images/<id>.png` 放进去后重新运行脚本即可。
+维基百科没有图的条目用 Codex 生成了插画，命名为 `images/<id>-ai.jpg`（页面上会标注“AI 生成”）。自己加图也用这个命名，放进去后重新运行脚本即可。

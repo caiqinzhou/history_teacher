@@ -102,7 +102,7 @@ function openItem(id) {
   const x = byId[id]; if (!x) return;
   markSeen(id);
   const pic = img(id) ? `<img class="hero" src="${img(id)}" alt="${esc(name(x))}">` : `<div class="hero-emoji">${icon(x)}</div>`;
-  const credit = IMG[id] ? `<div class="credit">图片：<a href="${IMG[id].page}" target="_blank" rel="noopener">维基百科「${esc(x.w)}」</a></div>` : '';
+  const credit = IMG[id]?.ai ? '<div class="credit">图片：AI 生成的示意插画，并非历史原貌</div>' : IMG[id] ? `<div class="credit">图片：<a href="${IMG[id].page}" target="_blank" rel="noopener">维基百科「${esc(x.w)}」</a></div>` : '';
   let body;
   if (isPerson(x)) {
     const evs = EV.filter(e => (e.p || []).includes(id));
