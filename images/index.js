@@ -31,6 +31,10 @@ window.IMG = {
 "src": "images/oracle.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%94%B2%E9%AA%A8%E6%96%87"
 },
+"sanxingdui": {
+"src": "images/sanxingdui.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%98%9F%E5%A0%86%E9%81%97%E5%9D%80"
+},
 "zhou": {
 "src": "images/zhou.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%89%A7%E9%87%8E%E4%B9%8B%E6%88%98"
@@ -43,13 +47,13 @@ window.IMG = {
 "src": "images/buddha.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%87%8A%E8%BF%A6%E7%89%9F%E5%B0%BC"
 },
-"hundred": {
-"src": "images/hundred.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E8%AF%B8%E5%AD%90%E7%99%BE%E5%AE%B6"
-},
 "athens": {
 "src": "images/athens.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%85%B8%E6%B0%91%E4%B8%BB"
+},
+"hundred": {
+"src": "images/hundred.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E8%AF%B8%E5%AD%90%E7%99%BE%E5%AE%B6"
 },
 "marathon": {
 "src": "images/marathon.jpg",
@@ -79,6 +83,10 @@ window.IMG = {
 "src": "images/wall.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%9F%8E"
 },
+"terracotta": {
+"src": "images/terracotta.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%85%B5%E9%A9%AC%E4%BF%91"
+},
 "chensheng": {
 "src": "images/chensheng-ai.jpg",
 "ai": true
@@ -103,6 +111,10 @@ window.IMG = {
 "src": "images/rome.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
 },
+"guangwu": {
+"src": "images/guangwu.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%85%89%E6%AD%A6%E5%B8%9D"
+},
 "christ": {
 "src": "images/christ.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%80%B6%E7%A8%A3"
@@ -111,9 +123,21 @@ window.IMG = {
 "src": "images/paper.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%94%A1%E4%BC%A6"
 },
+"dizhen": {
+"src": "images/dizhen.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%80%99%E9%A2%A8%E5%9C%B0%E5%8B%95%E5%84%80"
+},
 "chibi": {
 "src": "images/chibi.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%B5%A4%E5%A3%81%E4%B9%8B%E6%88%98"
+},
+"maya": {
+"src": "images/maya.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%91%AA%E9%9B%85%E6%96%87%E6%98%8E"
+},
+"lanting": {
+"src": "images/lanting.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F"
 },
 "mogao": {
 "src": "images/mogao.jpg",
@@ -123,6 +147,10 @@ window.IMG = {
 "src": "images/feishui-ai.jpg",
 "ai": true
 },
+"pi": {
+"src": "images/pi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%A5%96%E5%86%B2%E4%B9%8B"
+},
 "westrome": {
 "src": "images/westrome.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
@@ -130,6 +158,10 @@ window.IMG = {
 "xiaowen": {
 "src": "images/xiaowen-ai.jpg",
 "ai": true
+},
+"sui": {
+"src": "images/sui.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9A%8B%E6%9C%9D"
 },
 "canal": {
 "src": "images/canal.jpg",
@@ -151,6 +183,10 @@ window.IMG = {
 "src": "images/wencheng.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%96%87%E6%88%90%E5%85%AC%E4%B8%BB"
 },
+"wuzhou": {
+"src": "images/wuzhou.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%88%99%E5%A4%A9"
+},
 "jianzhen": {
 "src": "images/jianzhen.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%89%B4%E7%9C%9F"
@@ -171,6 +207,10 @@ window.IMG = {
 "src": "images/song.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%A1%A5%E5%85%B5%E5%8F%98"
 },
+"gunpowder": {
+"src": "images/gunpowder.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E8%8D%AF"
+},
 "printing": {
 "src": "images/printing.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%AF%95%E6%98%87"
@@ -186,6 +226,10 @@ window.IMG = {
 "crusade": {
 "src": "images/crusade.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81"
+},
+"qingming": {
+"src": "images/qingming.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96"
 },
 "jingkang": {
 "src": "images/jingkang-ai.jpg",
@@ -227,6 +271,14 @@ window.IMG = {
 "src": "images/zhenghe.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%83%91%E5%92%8C%E4%B8%8B%E8%A5%BF%E6%B4%8B"
 },
+"yongledadian": {
+"src": "images/yongledadian.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E4%B9%90%E5%A4%A7%E5%85%B8"
+},
+"forbiddencity": {
+"src": "images/forbiddencity.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%95%85%E5%AE%AB"
+},
 "gutenberg": {
 "src": "images/gutenberg.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%E5%86%85%E6%96%AF%C2%B7%E5%8F%A4%E8%85%BE%E5%A0%A1"
@@ -259,6 +311,18 @@ window.IMG = {
 "src": "images/bencao.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%9C%AC%E8%8D%89%E7%BA%B2%E7%9B%AE"
 },
+"armada": {
+"src": "images/armada.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E6%97%A0%E6%95%8C%E8%88%B0%E9%98%9F"
+},
+"hamlet": {
+"src": "images/hamlet.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%A7%86%E9%9B%B7%E7%89%B9"
+},
+"jihe": {
+"src": "images/jihe.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%87%A0%E4%BD%95%E5%8E%9F%E6%9C%AC"
+},
 "galileo": {
 "src": "images/galileo.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E4%BC%BD%E5%88%A9%E7%95%A5%C2%B7%E4%BC%BD%E5%88%A9%E8%8E%B1"
@@ -271,17 +335,29 @@ window.IMG = {
 "src": "images/qing.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D"
 },
-"newton": {
-"src": "images/newton.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E8%90%A8%E5%85%8B%C2%B7%E7%89%9B%E9%A1%BF"
-},
 "taiwan": {
 "src": "images/taiwan.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D"
 },
+"newton": {
+"src": "images/newton.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E8%90%A8%E5%85%8B%C2%B7%E7%89%9B%E9%A1%BF"
+},
+"peter": {
+"src": "images/peter.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E5%A4%A7%E5%B8%9D"
+},
+"junjichu": {
+"src": "images/junjichu.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%86%9B%E6%9C%BA%E5%A4%84"
+},
 "seaban": {
 "src": "images/seaban.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B7%9E%E5%8D%81%E4%B8%89%E8%A1%8C"
+},
+"honglou": {
+"src": "images/honglou.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%A5%BC%E6%A2%A6"
 },
 "industrial": {
 "src": "images/industrial.jpg",
@@ -307,9 +383,17 @@ window.IMG = {
 "src": "images/taiping.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9B%BD"
 },
+"expo1851": {
+"src": "images/expo1851.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%8D%9A%E8%A7%88%E4%BC%9A"
+},
 "darwin": {
 "src": "images/darwin.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%A7%8D%E8%B5%B7%E6%BA%90"
+},
+"yuanmingyuan": {
+"src": "images/yuanmingyuan.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89"
 },
 "yangwu": {
 "src": "images/yangwu-ai.jpg",
@@ -323,6 +407,10 @@ window.IMG = {
 "src": "images/meiji.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%BB%B4%E6%96%B0"
 },
+"telephone": {
+"src": "images/telephone.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%94%B5%E8%AF%9D"
+},
 "edison": {
 "src": "images/edison.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F"
@@ -335,9 +423,21 @@ window.IMG = {
 "src": "images/wuxu-ai.jpg",
 "ai": true
 },
+"radium": {
+"src": "images/radium.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%95%AD"
+},
 "wright": {
 "src": "images/wright.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E7%89%B9%E5%85%84%E5%BC%9F"
+},
+"relativity": {
+"src": "images/relativity.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA"
+},
+"jingzhang": {
+"src": "images/jingzhang.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E5%BC%A0%E9%93%81%E8%B7%AF"
 },
 "xinhai": {
 "src": "images/xinhai.jpg",
@@ -359,9 +459,17 @@ window.IMG = {
 "src": "images/cpc.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A"
 },
+"penicillin": {
+"src": "images/penicillin.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9D%92%E9%9C%89%E7%B4%A0"
+},
 "crisis": {
 "src": "images/crisis.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%90%A7%E6%9D%A1"
+},
+"saltmarch": {
+"src": "images/saltmarch.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%A3%9F%E7%9B%90%E8%BF%9B%E5%86%9B"
 },
 "longmarch": {
 "src": "images/longmarch.jpg",
@@ -391,6 +499,10 @@ window.IMG = {
 "src": "images/prc.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%BC%80%E5%9B%BD%E5%A4%A7%E5%85%B8"
 },
+"gagarin": {
+"src": "images/gagarin.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E9%87%8C%C2%B7%E5%8A%A0%E5%8A%A0%E6%9E%97"
+},
 "bomb": {
 "src": "images/bomb.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E4%B8%A4%E5%BC%B9%E4%B8%80%E6%98%9F"
@@ -398,6 +510,18 @@ window.IMG = {
 "moon": {
 "src": "images/moon.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E7%BD%9711%E5%8F%B7"
+},
+"artemisinin": {
+"src": "images/artemisinin.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9D%92%E8%92%BF%E7%B4%A0"
+},
+"hybridrice": {
+"src": "images/hybridrice.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9B%9C%E4%BA%A4%E6%B0%B4%E7%A8%BB"
+},
+"gaokao": {
+"src": "images/gaokao.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%8B%9B%E7%94%9F%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E8%80%83%E8%AF%95"
 },
 "reform": {
 "src": "images/reform.jpg",
@@ -415,6 +539,10 @@ window.IMG = {
 "src": "images/ussr.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E8%81%94%E8%A7%A3%E4%BD%93"
 },
+"apartheid": {
+"src": "images/apartheid.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%9D%9E%E7%A8%AE%E6%97%8F%E9%9A%94%E9%9B%A2"
+},
 "hongkong": {
 "src": "images/hongkong.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%9E%E5%BD%92"
@@ -427,37 +555,9 @@ window.IMG = {
 "src": "images/beijing2008.jpg",
 "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
 },
-"guangwu": {
-"src": "images/guangwu.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%85%89%E6%AD%A6%E5%B8%9D"
-},
-"sui": {
-"src": "images/sui.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E9%9A%8B%E6%9C%9D"
-},
-"wuzhou": {
-"src": "images/wuzhou.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%88%99%E5%A4%A9"
-},
-"gunpowder": {
-"src": "images/gunpowder.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E8%8D%AF"
-},
-"armada": {
-"src": "images/armada.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E6%97%A0%E6%95%8C%E8%88%B0%E9%98%9F"
-},
-"peter": {
-"src": "images/peter.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E5%A4%A7%E5%B8%9D"
-},
-"junjichu": {
-"src": "images/junjichu.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E5%86%9B%E6%9C%BA%E5%A4%84"
-},
-"expo1851": {
-"src": "images/expo1851.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%8D%9A%E8%A7%88%E4%BC%9A"
+"change4": {
+"src": "images/change4.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%AB%A6%E5%A8%A5%E5%9B%9B%E5%8F%B7"
 },
 "yu": {
 "src": "images/yu.jpg",
@@ -750,5 +850,81 @@ window.IMG = {
 "meiji_emp": {
 "src": "images/meiji_emp.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E5%A4%A9%E7%9A%87"
+},
+"zuchongzhi": {
+"src": "images/zuchongzhi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%A5%96%E5%86%B2%E4%B9%8B"
+},
+"wangxizhi": {
+"src": "images/wangxizhi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%BE%B2%E4%B9%8B"
+},
+"dufu": {
+"src": "images/dufu.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E7%94%AB"
+},
+"xuguangqi": {
+"src": "images/xuguangqi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%BE%90%E5%85%89%E5%90%AF"
+},
+"matteoricci": {
+"src": "images/matteoricci.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%8E%9B%E7%AA%A6"
+},
+"caoxueqin": {
+"src": "images/caoxueqin.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%9B%B9%E9%9B%AA%E8%8A%B9"
+},
+"zhantianyou": {
+"src": "images/zhantianyou.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A4%A9%E4%BD%91"
+},
+"tuyouyou": {
+"src": "images/tuyouyou.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%B1%A0%E5%91%A6%E5%91%A6"
+},
+"yuanlongping": {
+"src": "images/yuanlongping.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E8%A2%81%E9%9A%86%E5%B9%B3"
+},
+"archimedes_p": {
+"src": "images/archimedes_p.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7"
+},
+"shakespeare": {
+"src": "images/shakespeare.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E8%8E%8E%E5%A3%AB%E6%AF%94%E4%BA%9A"
+},
+"jenner": {
+"src": "images/jenner.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%8F%AF%C2%B7%E8%A9%B9%E7%B4%8D"
+},
+"bell": {
+"src": "images/bell.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%C2%B7%E6%A0%BC%E9%9B%B7%E5%8E%84%E5%A7%86%C2%B7%E8%B4%9D%E5%B0%94"
+},
+"curie": {
+"src": "images/curie.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%8E%9B%E4%B8%BD%C2%B7%E5%B1%85%E9%87%8C"
+},
+"einstein": {
+"src": "images/einstein.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6"
+},
+"fleming": {
+"src": "images/fleming.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E"
+},
+"gandhi": {
+"src": "images/gandhi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E9%9B%84%E7%94%98%E5%9C%B0"
+},
+"gagarin_p": {
+"src": "images/gagarin_p.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E9%87%8C%C2%B7%E5%8A%A0%E5%8A%A0%E6%9E%97"
+},
+"mandela": {
+"src": "images/mandela.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E5%B0%94%E9%80%8A%C2%B7%E6%9B%BC%E5%BE%B7%E6%8B%89"
 }
 };

@@ -14,10 +14,12 @@
 | `tools/fetch_images.py` | 按 `w` 字段从中文维基百科下载缺失的图，并重新生成 `images/index.js` |
 
 ## 数据模型（data.js）
-- `events`：`id, y`（年份，公元前为负）`, a`（1 表示“约”）`, r`（`cn` 中国 / `w` 世界）`, c`（类别：政治 经济 文化 科技 军事 思想 社会）`, dy`（朝代）`, e`（emoji）`, t, d, q`（想一想）`, l`（以史为鉴）`, p`（人物 id 列表）`, rel`（相关事件 id 列表）`, w`（维基词条名）
-- `people`：`id, n, life, r, role, bio, quote, w`；统治者另有 `reign:[起,止], dyn, gong`（功）`, guo`（过）
+- `events`：`id, y`（年份，公元前为负）`, a`（1 表示“约”）`, r`（`cn` 中国 / `w` 世界）`, c`（类别：政治 经济 文化 科技 军事 思想 社会）`, dy`（朝代）`, e`（emoji）`, t, d, q`（想一想）`, l`（以史为鉴）`, p`（人物 id 列表）`, rel`（相关事件 id 列表）`, w`（维基词条名）`, story`（详细经过，段落数组）`, fun`（“你知道吗”趣闻数组）
+- `people`：`id, n, life, r, role, bio`（一句话简介）`, quote, w, story`（传记，段落数组）`, keys`（人生大事 `[["年份","事情"],…]`）`, fun`；统治者另有 `reign:[起,止], dyn, gong`（功）`, guo`（过）
 - `topics`（闯关专题）、`themes`（以史为鉴锦囊）：`ev` 是事件 id 列表
 - `dynasties`：`n, s, e, cap, f, up, down, c`
+
+每个事件和人物都应有 `story`：事件写“背景 → 经过 → 影响”约三段；人物写成可读的小传（四五段，有场景和细节），配 4–8 条 `keys`、1–2 条 `fun`。
 
 `id` 必须唯一，`p`、`rel`、`ev` 里引用的 id 必须存在。人物至少要被一个事件的 `p` 引用。
 

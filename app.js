@@ -299,6 +299,8 @@ function shStep(d) {
   const x = byId[SH], list = isP(x) ? PPS : EV, i = list.indexOf(x) + d;
   if (list[i]) openItem(list[i].id, d);
 }
+const tale = (x, h) => x.story ? `<div class="sh-sec">${h}<small>约 ${Math.max(1, Math.round(x.story.join('').length / 400))} 分钟读完</small></div><div class="tale">${x.story.map(p => `<p>${esc(p)}</p>`).join('')}</div>` : '';
+const facts = x => x.fun ? `<div class="box fun"><b>✨ 你知道吗</b><ul>${x.fun.map(f => `<li>${esc(f)}</li>`).join('')}</ul></div>` : '';
 function sheetHTML(x) {
   const list = isP(x) ? PPS : EV, i = list.indexOf(x), prev = list[i - 1], next = list[i + 1];
   const hero = `<div class="sh-hero">${pic(x)}<button class="sh-x" data-act="shclose" aria-label="关闭">✕</button>
@@ -309,7 +311,10 @@ function sheetHTML(x) {
     const same = x.y == null ? [] : PPS.filter(p => p !== x && Math.abs(p.y - x.y) < 60 && p.r !== x.r).slice(0, 6);
     body = `<div><span class="tag ${x.r}">${region(x.r)}</span><span class="tag">${esc(x.role)}</span>${x.dyn ? `<span class="tag">${x.dyn}</span>` : ''}</div>
       ${x.reign ? `<div class="box" style="background:#fff3da"><b>👑 在位 / 掌权：${fmtY(x.reign[0])} — ${fmtY(x.reign[1])}（约${x.reign[1] - x.reign[0]}年）</b></div>` : ''}
-      <p>${esc(x.bio)}</p>${x.quote ? `<div class="box quote">“${esc(x.quote)}”</div>` : ''}
+      <p class="lead">${esc(x.bio)}</p>${x.quote ? `<div class="box quote">“${esc(x.quote)}”</div>` : ''}
+      ${tale(x, '📖 人物传记')}
+      ${x.keys ? `<div class="sh-sec">🗓️ 人生大事</div><ol class="keys">${x.keys.map(([y, t]) => `<li><b>${esc(y)}</b>${esc(t)}</li>`).join('')}</ol>` : ''}
+      ${facts(x)}
       ${x.gong ? `<div class="sh-sec">⚖️ 功过评说</div><div class="gg"><div class="g"><b>👍 功</b>${esc(x.gong)}</div><div class="b"><b>👎 过</b>${esc(x.guo || '—')}</div></div>
         <div class="box think"><b>🤔 想一想</b>评价历史人物要“一分为二”：既看到功劳，也看到过错。你会怎样评价${esc(x.n)}？</div>` : ''}
       ${evs.length ? `<div class="sh-sec">📜 相关事件</div><div class="minis">${evs.map(mini).join('')}</div>` : ''}
@@ -318,7 +323,8 @@ function sheetHTML(x) {
     const other = EV.filter(e => e.r !== x.r).sort((a, b) => Math.abs(a.y - x.y) - Math.abs(b.y - x.y)).slice(0, 4);
     const rel = [...new Set([...(x.rel || []), ...EV.filter(e => (e.rel || []).includes(x.id)).map(e => e.id)])].map(r => byId[r]);
     body = `<div><span class="tag ${x.r}">${region(x.r)}</span><span class="tag cat" style="--c:${CAT[x.c]}">${x.c}</span>${x.dy ? `<span class="tag">${x.dy}</span>` : ''}<span class="tag">${period(x.y).n}</span></div>
-      <p>${esc(x.d)}</p>
+      <p class="lead">${esc(x.d)}</p>
+      ${tale(x, '📖 详细经过')}${facts(x)}
       ${x.q ? `<div class="box think"><b>🤔 想一想</b>${esc(x.q)}</div>` : ''}
       ${x.l ? `<div class="box lesson"><b>💡 以史为鉴</b>${esc(x.l)}</div>` : ''}
       ${x.p ? `<div class="sh-sec">👤 关键人物</div><div class="minis">${x.p.map(p => mini(byId[p])).join('')}</div>` : ''}
