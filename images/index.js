@@ -71,9 +71,17 @@ window.IMG = {
 "src": "images/alexander.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%E5%A4%A7%E5%B8%9D"
 },
+"changping": {
+"src": "images/changping-ai.jpg",
+"ai": true
+},
 "dujiangyan": {
 "src": "images/dujiangyan.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%83%BD%E6%B1%9F%E5%A0%B0"
+},
+"archimedes": {
+"src": "images/archimedes-ai.jpg",
+"ai": true
 },
 "qin": {
 "src": "images/qin.jpg",
@@ -125,7 +133,7 @@ window.IMG = {
 },
 "dizhen": {
 "src": "images/dizhen.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E5%80%99%E9%A2%A8%E5%9C%B0%E5%8B%95%E5%84%80"
+"page": "https://zh.wikipedia.org/wiki/%E5%80%99%E9%A3%8E%E5%9C%B0%E5%8A%A8%E4%BB%AA"
 },
 "chibi": {
 "src": "images/chibi.jpg",
@@ -133,11 +141,11 @@ window.IMG = {
 },
 "maya": {
 "src": "images/maya.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E7%91%AA%E9%9B%85%E6%96%87%E6%98%8E"
+"page": "https://zh.wikipedia.org/wiki/%E7%8E%9B%E9%9B%85%E6%96%87%E6%98%8E"
 },
 "lanting": {
 "src": "images/lanting.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F"
+"page": "https://zh.wikipedia.org/wiki/%E5%85%B0%E4%BA%AD%E9%9B%86%E5%BA%8F"
 },
 "mogao": {
 "src": "images/mogao.jpg",
@@ -229,7 +237,7 @@ window.IMG = {
 },
 "qingming": {
 "src": "images/qingming.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96"
+"page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE"
 },
 "jingkang": {
 "src": "images/jingkang-ai.jpg",
@@ -277,7 +285,7 @@ window.IMG = {
 },
 "forbiddencity": {
 "src": "images/forbiddencity.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E6%95%85%E5%AE%AB"
+"page": "https://zh.wikipedia.org/wiki/%E7%B4%AB%E7%A6%81%E5%9F%8E"
 },
 "gutenberg": {
 "src": "images/gutenberg.jpg",
@@ -370,6 +378,10 @@ window.IMG = {
 "france": {
 "src": "images/france.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD"
+},
+"vaccine": {
+"src": "images/vaccine-ai.jpg",
+"ai": true
 },
 "opium": {
 "src": "images/opium.jpg",
@@ -517,7 +529,7 @@ window.IMG = {
 },
 "hybridrice": {
 "src": "images/hybridrice.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E9%9B%9C%E4%BA%A4%E6%B0%B4%E7%A8%BB"
+"page": "https://zh.wikipedia.org/wiki/%E6%9D%82%E4%BA%A4%E6%B0%B4%E7%A8%BB"
 },
 "gaokao": {
 "src": "images/gaokao.jpg",
@@ -541,7 +553,7 @@ window.IMG = {
 },
 "apartheid": {
 "src": "images/apartheid.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%9D%9E%E7%A8%AE%E6%97%8F%E9%9A%94%E9%9B%A2"
+"page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%9D%9E%E7%A7%8D%E6%97%8F%E9%9A%94%E7%A6%BB"
 },
 "hongkong": {
 "src": "images/hongkong.jpg",
@@ -851,6 +863,10 @@ window.IMG = {
 "src": "images/meiji_emp.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E5%A4%A9%E7%9A%87"
 },
+"zhangheng": {
+"src": "images/zhangheng-ai.jpg",
+"ai": true
+},
 "zuchongzhi": {
 "src": "images/zuchongzhi.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E7%A5%96%E5%86%B2%E4%B9%8B"
@@ -897,11 +913,11 @@ window.IMG = {
 },
 "jenner": {
 "src": "images/jenner.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%8F%AF%C2%B7%E8%A9%B9%E7%B4%8D"
+"page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%BE%B7%E5%8D%8E%C2%B7%E8%A9%B9%E7%BA%B3"
 },
 "bell": {
 "src": "images/bell.jpg",
-"page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%C2%B7%E6%A0%BC%E9%9B%B7%E5%8E%84%E5%A7%86%C2%B7%E8%B4%9D%E5%B0%94"
+"page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%C2%B7%E6%A0%BC%E6%8B%89%E6%B1%89%E5%A7%86%C2%B7%E8%B4%9D%E5%B0%94"
 },
 "curie": {
 "src": "images/curie.jpg",
