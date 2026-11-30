@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>时光漫游 · 历史课堂</title>
+<meta name="description" content="面向中小学生的互动历史学习网站：中外对照时间线、人物、关系图谱、以史为鉴、历史挑战。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#timeline">📜 时光漫游</a>
+  <input id="q" type="search" placeholder="搜索事件、人物、朝代…" aria-label="搜索">
+  <button id="dice" title="随机打开一个历史故事">🎲</button>
+  <span id="progress" title="你已经探索过的历史故事"></span>
+</header>
+<nav id="tabs">
+  <a href="#timeline">🕰️<span>时间长河</span></a>
+  <a href="#events">🔍<span>事件库</span></a>
+  <a href="#people">👤<span>人物</span></a>
+  <a href="#graph">🕸️<span>关系图谱</span></a>
+  <a href="#lessons">💡<span>以史为鉴</span></a>
+  <a href="#quiz">🏆<span>挑战</span></a>
+</nav>
+<main id="view"></main>
+<dialog id="modal"><button class="close" aria-label="关闭">✕</button><div id="modalBody"></div></dialog>
+<footer>图片来自维基百科 / Wikimedia Commons，版权归原作者，遵循各自授权协议。年代中“约”表示大致年份。</footer>
+<script src="data.js"></script>
+<script src="images/index.js" onerror="window.IMG={}"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
