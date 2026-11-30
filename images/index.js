@@ -427,6 +427,38 @@ window.IMG = {
 "src": "images/beijing2008.jpg",
 "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
 },
+"guangwu": {
+"src": "images/guangwu.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%85%89%E6%AD%A6%E5%B8%9D"
+},
+"sui": {
+"src": "images/sui.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9A%8B%E6%9C%9D"
+},
+"wuzhou": {
+"src": "images/wuzhou.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%88%99%E5%A4%A9"
+},
+"gunpowder": {
+"src": "images/gunpowder.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E8%8D%AF"
+},
+"armada": {
+"src": "images/armada.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E6%97%A0%E6%95%8C%E8%88%B0%E9%98%9F"
+},
+"peter": {
+"src": "images/peter.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E5%A4%A7%E5%B8%9D"
+},
+"junjichu": {
+"src": "images/junjichu.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%86%9B%E6%9C%BA%E5%A4%84"
+},
+"expo1851": {
+"src": "images/expo1851.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%8D%9A%E8%A7%88%E4%BC%9A"
+},
 "yu": {
 "src": "images/yu.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%A6%B9"
@@ -626,5 +658,97 @@ window.IMG = {
 "qianxuesen": {
 "src": "images/qianxuesen.jpg",
 "page": "https://zh.wikipedia.org/wiki/%E9%92%B1%E5%AD%A6%E6%A3%AE"
+},
+"zhouwuwang": {
+"src": "images/zhouwuwang.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%91%A8%E6%AD%A6%E7%8E%8B"
+},
+"liubang": {
+"src": "images/liubang.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E9%AB%98%E7%A5%96"
+},
+"liuxiu": {
+"src": "images/liuxiu.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%85%89%E6%AD%A6%E5%B8%9D"
+},
+"xiaowendi": {
+"src": "images/xiaowendi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E9%AD%8F%E5%AD%9D%E6%96%87%E5%B8%9D"
+},
+"yangjian": {
+"src": "images/yangjian.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9A%8B%E6%96%87%E5%B8%9D"
+},
+"yangguang": {
+"src": "images/yangguang.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9A%8B%E7%82%80%E5%B8%9D"
+},
+"wuzetian": {
+"src": "images/wuzetian.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%88%99%E5%A4%A9"
+},
+"xuanzong": {
+"src": "images/xuanzong.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%94%90%E7%8E%84%E5%AE%97"
+},
+"huizong": {
+"src": "images/huizong.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%BE%BD%E5%AE%97"
+},
+"zhudi": {
+"src": "images/zhudi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%88%90%E7%A5%96"
+},
+"chongzhen": {
+"src": "images/chongzhen-ai.jpg",
+"ai": true
+},
+"yongzheng": {
+"src": "images/yongzheng.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D"
+},
+"qianlong": {
+"src": "images/qianlong.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%B9%BE%E9%9A%86%E5%B8%9D"
+},
+"cixi": {
+"src": "images/cixi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%85%88%E7%A6%A7%E5%A4%AA%E5%90%8E"
+},
+"guangxu": {
+"src": "images/guangxu.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%85%89%E7%BB%AA%E5%B8%9D"
+},
+"puyi": {
+"src": "images/puyi.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA"
+},
+"hammurabi_p": {
+"src": "images/hammurabi_p.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E8%B0%9F%E6%8B%89%E6%AF%94"
+},
+"augustus": {
+"src": "images/augustus.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD"
+},
+"charlemagne_p": {
+"src": "images/charlemagne_p.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E6%9B%BC"
+},
+"elizabeth": {
+"src": "images/elizabeth.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E4%B8%BD%E8%8E%8E%E7%99%BD%E4%B8%80%E4%B8%96"
+},
+"peter_p": {
+"src": "images/peter_p.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E5%A4%A7%E5%B8%9D"
+},
+"victoria": {
+"src": "images/victoria.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A%E5%A5%B3%E7%8E%8B"
+},
+"meiji_emp": {
+"src": "images/meiji_emp.jpg",
+"page": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E5%A4%A9%E7%9A%87"
 }
 };

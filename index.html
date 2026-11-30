@@ -4,27 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>时光漫游 · 历史课堂</title>
-<meta name="description" content="面向中小学生的互动历史学习网站：中外对照时间线、人物、关系图谱、以史为鉴、历史挑战。">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
+<meta name="description" content="面向中小学生的互动历史学习网站：中外对照时间轴、帝王谱、专题闯关、关系图谱、历史小游戏。">
+<meta name="theme-color" content="#fff8ec">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <a class="logo" href="#timeline">📜 时光漫游</a>
-  <input id="q" type="search" placeholder="搜索事件、人物、朝代…" aria-label="搜索">
-  <button id="dice" title="随机打开一个历史故事">🎲</button>
-  <span id="progress" title="你已经探索过的历史故事"></span>
+<header id="top">
+  <a class="logo" href="#/home"><span class="logo-ic">⏳</span><span class="logo-tx">时光漫游</span></a>
+  <nav id="tabs">
+    <a href="#/home" data-v="home"><i>🏠</i><span>首页</span></a>
+    <a href="#/timeline" data-v="timeline"><i>⏳</i><span>时间轴</span></a>
+    <a href="#/topics" data-v="topics"><i>🗺️</i><span>专题</span></a>
+    <a href="#/wiki" data-v="wiki"><i>📚</i><span>百科</span></a>
+    <a href="#/quiz" data-v="quiz"><i>🎮</i><span>挑战</span></a>
+  </nav>
+  <div class="search">
+    <input id="q" type="search" placeholder="🔍 搜索事件、人物、朝代…" aria-label="搜索" autocomplete="off">
+    <div id="suggest" hidden></div>
+  </div>
+  <button id="dice" class="icon-btn" title="历史盲盒：随机打开一个故事">🎲</button>
+  <button id="badge" class="badge" title="我的等级"></button>
 </header>
-<nav id="tabs">
-  <a href="#timeline">🕰️<span>时间长河</span></a>
-  <a href="#events">🔍<span>事件库</span></a>
-  <a href="#people">👤<span>人物</span></a>
-  <a href="#graph">🕸️<span>关系图谱</span></a>
-  <a href="#lessons">💡<span>以史为鉴</span></a>
-  <a href="#quiz">🏆<span>挑战</span></a>
-</nav>
+
+<div id="hud" hidden><b id="hudYear">—</b><span id="hudEra"></span><span id="hudCn"></span></div>
+<div id="minimap" hidden><div id="mmSegs"></div><div id="mmThumb"></div></div>
+
 <main id="view"></main>
-<dialog id="modal"><button class="close" aria-label="关闭">✕</button><div id="modalBody"></div></dialog>
+
+<dialog id="sheet"><div id="sheetBody"></div></dialog>
+<div id="story" hidden></div>
+<div id="toast"></div>
+<canvas id="confetti"></canvas>
+
 <footer>图片来自维基百科 / Wikimedia Commons（版权归原作者，遵循各自授权协议），少量为 AI 生成的示意插画。年代中“约”表示大致年份。</footer>
 <script src="data.js"></script>
 <script src="images/index.js" onerror="window.IMG={}"></script>
